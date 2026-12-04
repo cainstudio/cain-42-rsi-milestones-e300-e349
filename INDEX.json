@@ -1,0 +1,515 @@
+[
+ {
+  "bundle": "e349-source-diversity-2026-11-26",
+  "seal": "OMEGA-000000341",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-26T04:32:01Z",
+  "sealed_merkle_root": "6371e65d5fc85c1094821fe31b006abc2800e4fdba883f3187b296b8c555d3ea",
+  "root_matches": true,
+  "study_verdict": "NOT_SUPPORTED"
+ },
+ {
+  "bundle": "e348-robustness-ceiling-2026-11-26",
+  "seal": "OMEGA-000000340",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-26T04:26:42Z",
+  "sealed_merkle_root": "00a71f061383fa6486d5968372db85c1f57042e2ad976ba528744f76a8965a2b",
+  "root_matches": true,
+  "study_verdict": "NOT_SUPPORTED"
+ },
+ {
+  "bundle": "e347-replacement-2026-11-26",
+  "seal": "OMEGA-000000339",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-26T04:12:26Z",
+  "sealed_merkle_root": "1672b06d9f6cb60d43f70c019348e7884a300f3fb9d13f234c73ce88f5af6db7",
+  "root_matches": true,
+  "study_verdict": "NOT_SUPPORTED"
+ },
+ {
+  "bundle": "e346l-signed-lift-2026-11-26",
+  "seal": "OMEGA-000000342",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-26T04:42:38Z",
+  "sealed_merkle_root": "3b0beee928cf130b939969e95120bdc03cee9cc8678a80340d19d79900bb0a32",
+  "root_matches": true,
+  "study_verdict": "SIGNED_TIMEBOXED_LIFT"
+ },
+ {
+  "bundle": "e346-exact-minimum-2026-11-26",
+  "seal": "OMEGA-000000337",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-26T03:56:37Z",
+  "sealed_merkle_root": "a43ecd791d5f84ad9c8e256a1fb591622bd4ba47abb0b54720536be69661f553",
+  "root_matches": true,
+  "study_verdict": "EXACT_MINIMUM_CLASS_CERTIFICATE_SUPPORTED"
+ },
+ {
+  "bundle": "e345r-immediate-revocation-2026-11-26",
+  "seal": "OMEGA-000000338",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-26T04:06:01Z",
+  "sealed_merkle_root": "6f490f00d6323441cf1fe350a6fcdfada7b71cf51c1e7ccb261c66d04144f70a",
+  "root_matches": true,
+  "study_verdict": "IMMEDIATE_CROSS_PROCESS_REVOCATION"
+ },
+ {
+  "bundle": "e345-repair-budget-2026-11-26",
+  "seal": "OMEGA-000000335",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-26T03:46:26Z",
+  "sealed_merkle_root": "bb4b745dddb97da096fc16548aba4a7c456bf3134233f486e51661d2feb64943",
+  "root_matches": true,
+  "study_verdict": "NOT_SUPPORTED"
+ },
+ {
+  "bundle": "e344p-cross-process-2026-11-26",
+  "seal": "OMEGA-000000334",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-26T03:41:38Z",
+  "sealed_merkle_root": "9e4025acf74c51039b830d3afc8299772a5da80a0fffd84aa62c2f85d603fc52",
+  "root_matches": true,
+  "study_verdict": "NOT_SUPPORTED"
+ },
+ {
+  "bundle": "e344-refusal-guided-reread-2026-11-26",
+  "seal": "OMEGA-000000332",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-26T03:30:04Z",
+  "sealed_merkle_root": "c3583470bf0ea7d2a5ad23b857a1cd51c4caa6387a9d2c65842465d4bc659f45",
+  "root_matches": true,
+  "study_verdict": "NOT_SUPPORTED"
+ },
+ {
+  "bundle": "e343x-flaky-purchase-2026-11-26",
+  "seal": "OMEGA-000000331",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-26T03:13:05Z",
+  "sealed_merkle_root": "cc91ea2ae48b7f5f044dd61bfcc42889dbab31401f78fc8f32fec56baedbb70b",
+  "root_matches": true,
+  "study_verdict": "NOT_SUPPORTED"
+ },
+ {
+  "bundle": "e343g-governed-identification-2026-11-26",
+  "seal": "OMEGA-000000330",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-26T03:11:29Z",
+  "sealed_merkle_root": "32025e7486ce3bea649f81f377481c35105a7ce4b2e7352846dd95dde04145f6",
+  "root_matches": true,
+  "study_verdict": "GOVERNED_IDENTIFICATION_EXACT"
+ },
+ {
+  "bundle": "e343-class-certificates-2026-11-26",
+  "seal": "OMEGA-000000328",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-26T03:07:44Z",
+  "sealed_merkle_root": "2c99946960f00c3aee6354a411ba1aa892f261c574e31767e02660ad2ebd988e",
+  "root_matches": true,
+  "study_verdict": "CLASS_CERTIFICATE_GENERALIZES_SUPPORTED"
+ },
+ {
+  "bundle": "e342r-retry-policy-2026-11-26",
+  "seal": "OMEGA-000000322",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-26T01:29:10Z",
+  "sealed_merkle_root": "f96c3e1123453519b32c4d479809ec209f8592d6312f610f44233ad07c5d3ab3",
+  "root_matches": true,
+  "study_verdict": "RETRY_POLICY_FRONTIER_MAPPED"
+ },
+ {
+  "bundle": "e342-adaptive-cascade-2026-11-26",
+  "seal": "OMEGA-000000320",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-26T01:16:32Z",
+  "sealed_merkle_root": "c486a7921dadcd96e3de0c04e7ecab04e849a554c2610f9cb40ec0cbeb20174b",
+  "root_matches": true,
+  "study_verdict": "NOT_SUPPORTED"
+ },
+ {
+  "bundle": "e341m-midpipeline-2026-11-26",
+  "seal": "OMEGA-000000319",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-26T01:03:48Z",
+  "sealed_merkle_root": "1e1b08e8184b428574c9a1a60daf3a033fe03a2c9e76fa0dc2031779f166eb46",
+  "root_matches": true,
+  "study_verdict": "MIDPIPELINE_CAPTURE_FAILS_CLOSED"
+ },
+ {
+  "bundle": "e341-reread-split-2026-11-26",
+  "seal": "OMEGA-000000318",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-26T00:59:58Z",
+  "sealed_merkle_root": "f98669f7979036e5adf4789ece3a95fe306fb31db6a161dacdabb2262bf389f3",
+  "root_matches": true,
+  "study_verdict": "REREAD_BOUNDARY_SUPPORTED"
+ },
+ {
+  "bundle": "e340p-certificate-pipeline-2026-11-26",
+  "seal": "OMEGA-000000317",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-26T00:52:10Z",
+  "sealed_merkle_root": "e9ab35484ad25fedbc61b8f5862e7ff5b2e1cee13213bfca1f0702c17fc607f4",
+  "root_matches": true,
+  "study_verdict": "END_TO_END_PIPELINE_EXACT"
+ },
+ {
+  "bundle": "e340-noisy-audit-2026-11-26",
+  "seal": "OMEGA-000000316",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-26T00:50:19Z",
+  "sealed_merkle_root": "dc3c8221300b30545cabbe81d66c3095280a2395eb1536832610a0327cd91191",
+  "root_matches": true,
+  "study_verdict": "NOT_SUPPORTED"
+ },
+ {
+  "bundle": "e339-cost-of-trust-2026-11-26",
+  "seal": "OMEGA-000000314",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-26T00:34:55Z",
+  "sealed_merkle_root": "a811e5bafb4b6ca645541d6f08c2688960ae0a1d0c8d7ee4fcab6f93d55772b8",
+  "root_matches": true,
+  "study_verdict": "CHEAP_VERIFICATION_DOMINATES"
+ },
+ {
+  "bundle": "e338-repeated-partitions-2026-11-26",
+  "seal": "OMEGA-000000313",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-26T00:33:05Z",
+  "sealed_merkle_root": "bcbe6282e3d79c59006fe6e740bc2b3c5d1e24c07de7dc5ef1b3ef8d6d80fe38",
+  "root_matches": true,
+  "study_verdict": "REPEATED_PARTITION_AUDIT_SUPPORTED"
+ },
+ {
+  "bundle": "e337-whole-class-certificate-2026-11-26",
+  "seal": "OMEGA-000000323",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-26T01:36:01Z",
+  "sealed_merkle_root": "c38d744a2dbbed715470eeed562efe2a42093f3b485de851655a0f94e3711b2f",
+  "root_matches": true,
+  "study_verdict": "WHOLE_CLASS_CERTIFICATE_SUPPORTED"
+ },
+ {
+  "bundle": "e336-pooled-audit-2026-11-26",
+  "seal": "OMEGA-000000311",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-26T00:04:48Z",
+  "sealed_merkle_root": "24471f0f4d793ba3a6e69a8a90be20b6beb3ba541ca00f9783c9bf99dfb4e79b",
+  "root_matches": true,
+  "study_verdict": "NOT_SUPPORTED"
+ },
+ {
+  "bundle": "e335-pre-purchase-verification-2026-11-26",
+  "seal": "OMEGA-000000312",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-26T00:05:37Z",
+  "sealed_merkle_root": "1198cd589fb95b7ed9ac877e6b0ea58f3e283c9e2951296a4853e13bf7d5dc8d",
+  "root_matches": true,
+  "study_verdict": "PRE_PURCHASE_VERIFICATION_SUPPORTED"
+ },
+ {
+  "bundle": "e334-buying-disjointness-2026-11-25",
+  "seal": "OMEGA-000000308",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-25T23:56:45Z",
+  "sealed_merkle_root": "e2b6f678f65595b8963639bb45a969486dd84947648f9c858fe4f2dfc015a820",
+  "root_matches": true,
+  "study_verdict": "DISJOINTNESS_PURCHASE_SUPPORTED"
+ },
+ {
+  "bundle": "e333-transition-closure-2026-11-25",
+  "seal": "OMEGA-000000309",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-25T23:56:54Z",
+  "sealed_merkle_root": "16730de9db75c2afda46bffb4b49a80df39071bd0f91ecbd6c5413ba9ca76c6c",
+  "root_matches": true,
+  "study_verdict": "TRANSITION_CLOSURE_CERTIFICATE_SUPPORTED"
+ },
+ {
+  "bundle": "e333-audit-budget-2026-11-25",
+  "seal": "OMEGA-000000304",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-25T23:47:51Z",
+  "sealed_merkle_root": "b502e3a0d9b95c42f816ba2a10acb0de653667e0a1719c67b1baddb9036ad956",
+  "root_matches": true,
+  "study_verdict": "NOT_SUPPORTED"
+ },
+ {
+  "bundle": "e332-sequential-certificate-2026-11-25",
+  "seal": "OMEGA-000000300",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-25T23:35:55Z",
+  "sealed_merkle_root": "5f643838e13d39d6bb7ba4a76d1f3dc2237e34eeb2fdc8954419024d7a884431",
+  "root_matches": true,
+  "study_verdict": "SEQUENTIAL_CERTIFICATE_SOUNDNESS_SUPPORTED"
+ },
+ {
+  "bundle": "e331l-rule-leases-2026-11-25",
+  "seal": "OMEGA-000000307",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-25T23:51:23Z",
+  "sealed_merkle_root": "333e2d130f19490363428fa31d564fb4356d62051ae8819a877218e86b47f00d",
+  "root_matches": true,
+  "study_verdict": "RULE_LEASE_GOVERNANCE_SUPPORTED"
+ },
+ {
+  "bundle": "e331d-silent-drift-2026-11-25",
+  "seal": "OMEGA-000000302",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-25T23:39:04Z",
+  "sealed_merkle_root": "d792b4c9e603bcde28fce6921e28e06d2f1bb4179581fea7411e22a123602801",
+  "root_matches": true,
+  "study_verdict": "DRIFT_FAIL_CLOSED_RECOVERY_SUPPORTED"
+ },
+ {
+  "bundle": "e331-silent-drift-2026-11-25",
+  "seal": "OMEGA-000000299",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-25T23:34:07Z",
+  "sealed_merkle_root": "d792b4c9e603bcde28fce6921e28e06d2f1bb4179581fea7411e22a123602801",
+  "root_matches": true,
+  "study_verdict": "DRIFT_FAIL_CLOSED_RECOVERY_SUPPORTED"
+ },
+ {
+  "bundle": "e331-schedule-transfer-2026-11-25",
+  "seal": "OMEGA-000000298",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-25T23:28:43Z",
+  "sealed_merkle_root": "6b82cbb124e52fa9ca6602dd1c64080a452238fa11ccee5a047382910c08174a",
+  "root_matches": true,
+  "study_verdict": "NOT_SUPPORTED"
+ },
+ {
+  "bundle": "e330-live-state-attestation-2026-11-25",
+  "seal": "OMEGA-000000294",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-25T21:25:11Z",
+  "sealed_merkle_root": "2cf6ca302a9db32cedb8e33301548a9499790b6779475325b1d937759c0b2346",
+  "root_matches": true,
+  "study_verdict": "LIVE_STATE_ATTESTATION_SUPPORTED"
+ },
+ {
+  "bundle": "e327q-quantized-audit-2026-11-25",
+  "seal": "OMEGA-000000296",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-25T22:07:16Z",
+  "sealed_merkle_root": "9193e1eb2c93ca27a0dc81578df54dab879c2cc2faed012f59e6bd6f90adbe4d",
+  "root_matches": true,
+  "study_verdict": "NOT_SUPPORTED"
+ },
+ {
+  "bundle": "e327-live-surface-verified-2026-11-25",
+  "seal": "OMEGA-000000293",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-25T21:22:25Z",
+  "sealed_merkle_root": "9cf3940055e59c8f47d0d819cca4a0c9c6a20fd6212dfa9425e35f6414a1ea10",
+  "root_matches": true,
+  "study_verdict": "LIVE_SURFACE_VERIFIED"
+ },
+ {
+  "bundle": "e326-fallible-verifier-2026-11-25",
+  "seal": "OMEGA-000000291",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-25T21:20:40Z",
+  "sealed_merkle_root": "8976f714ea5ddfd3ae4805b9dce8b4652259540160c252796af30aa39463e6d4",
+  "root_matches": true,
+  "study_verdict": "FALLIBLE_VERIFIER_COMPLETENESS_SUPPORTED"
+ },
+ {
+  "bundle": "e325-top-stack-normalized-2026-11-25",
+  "seal": "OMEGA-000000288",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-25T21:06:34Z",
+  "sealed_merkle_root": "4d427ccd7b5ea01dcaf825ab3bccbecda0683dea9fdb38eb58240f72cc10e77f",
+  "root_matches": true,
+  "study_verdict": "TOP_STACK_NORMALIZED"
+ },
+ {
+  "bundle": "e324-fractional-hitting-2026-11-25",
+  "seal": "OMEGA-000000286",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-25T21:03:23Z",
+  "sealed_merkle_root": "7e4c5807be508a2560bd85631547dc89ac6a4ae698fff2c7db9ef41bb6803a18",
+  "root_matches": true,
+  "study_verdict": "NOT_SUPPORTED"
+ },
+ {
+  "bundle": "e323-surface-attestation-2026-11-25",
+  "seal": "OMEGA-000000285",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-25T20:53:17Z",
+  "sealed_merkle_root": "6bc19af729d499da65eed3c590ed80934dc0cbbc7a3e6866570010a078e57d02",
+  "root_matches": true,
+  "study_verdict": "DEFECTS_FOUND"
+ },
+ {
+  "bundle": "e322-anchor-completeness-2026-11-25",
+  "seal": "OMEGA-000000289",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-25T21:08:39Z",
+  "sealed_merkle_root": "cffdd93e29cf1ae1fb88e0b33e85ef3050b9af2c4baecbf7b3c4bd8bcdb7ec44",
+  "root_matches": true,
+  "study_verdict": "ANCHOR_COMPLETENESS_REQUIRED"
+ },
+ {
+  "bundle": "e321-threshold-selection-2026-11-25",
+  "seal": "OMEGA-000000282",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-25T20:43:40Z",
+  "sealed_merkle_root": "6017c35941c4de1a5904a7d6e44ac44559ec2c96d7e247d92745035cb956a861",
+  "root_matches": true,
+  "study_verdict": "NOT_SUPPORTED"
+ },
+ {
+  "bundle": "e320-deferred-anchor-allocation-2026-11-25",
+  "seal": "OMEGA-000000279",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-25T20:14:22Z",
+  "sealed_merkle_root": "64460f34fcc5ea7adfb0422effc995af22832773f349feea6e57ed39f97146af",
+  "root_matches": true,
+  "study_verdict": "NOT_SUPPORTED"
+ },
+ {
+  "bundle": "e318-disjoint-cap-2026-11-25",
+  "seal": "OMEGA-000000283",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-25T20:49:46Z",
+  "sealed_merkle_root": "4f24b487827c57aba8f149011c0dc905874e06c26e7d69c35ac1539873783ed0",
+  "root_matches": true,
+  "study_verdict": "DISJOINT_CAP_SUPPORTED"
+ },
+ {
+  "bundle": "e317-hitting-number-2026-11-25",
+  "seal": "OMEGA-000000280",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-25T20:19:30Z",
+  "sealed_merkle_root": "a4d96243fe8838ca7c80c5b025040837ddeda030fe21ad0da9512e8a7f15dd2b",
+  "root_matches": true,
+  "study_verdict": "OVERLAP_GOVERNED_DENIAL_SUPPORTED"
+ },
+ {
+  "bundle": "e316-certificate-redundancy-2026-11-25",
+  "seal": "OMEGA-000000277",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-25T19:59:37Z",
+  "sealed_merkle_root": "ec209a8786dc41cfbca567b835b9323552e65286111ee00e724bc5b3f4c493db",
+  "root_matches": true,
+  "study_verdict": "NOT_SUPPORTED"
+ },
+ {
+  "bundle": "e314-unanimity-verified-2026-11-25",
+  "seal": "OMEGA-000000281",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-25T20:24:57Z",
+  "sealed_merkle_root": "45800aa96eef9ee891a6a8b95113994ce4a8475139430252fc9e665ce95666fb",
+  "root_matches": true,
+  "study_verdict": "UNANIMOUS_PATH_VERIFIED"
+ },
+ {
+  "bundle": "e313-escalation-ladder-2026-11-25",
+  "seal": "OMEGA-000000278",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-25T20:04:01Z",
+  "sealed_merkle_root": "46cfffceb94298e5f36f8d7f524afa2b4b20287a2b57f0c793905c495341da9d",
+  "root_matches": true,
+  "study_verdict": "ESCALATION_LADDER_SUPPORTED"
+ },
+ {
+  "bundle": "e312-corruption-budget-2026-11-25",
+  "seal": "OMEGA-000000275",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-25T19:48:34Z",
+  "sealed_merkle_root": "0406a4a1318798bd416f495bdc01f9ed73a868de0b1905739dc117b7a2ca1da6",
+  "root_matches": true,
+  "study_verdict": "CORRUPTION_BUDGET_SUPPORTED"
+ },
+ {
+  "bundle": "e311-audit-correlation-2026-11-25",
+  "seal": "OMEGA-000000272",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-25T19:12:18Z",
+  "sealed_merkle_root": "209eb7f5f3e854d93fc3278c8a30fb2b1ea679c07e641c865a2d858c4d7c7774",
+  "root_matches": true,
+  "study_verdict": "AUDIT_CORRELATION_SUPPORTED"
+ },
+ {
+  "bundle": "e310-fallible-auditor-2026-11-25",
+  "seal": "OMEGA-000000271",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-25T19:02:42Z",
+  "sealed_merkle_root": "9da57e0c5fb651c701ed9accece284e2ddc62fd6c414cb14f749d76e323d1f9a",
+  "root_matches": true,
+  "study_verdict": "FALLIBLE_AUDITOR_SUPPORTED"
+ },
+ {
+  "bundle": "e309-cross-rule-resolution-2026-11-25",
+  "seal": "OMEGA-000000274",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-25T19:19:54Z",
+  "sealed_merkle_root": "20781cc9a91b3da142dce12a612b68baf77130cc5a748f0650deb8726688b340",
+  "root_matches": true,
+  "study_verdict": "CROSS_RULE_RESOLUTION_SUPPORTED"
+ },
+ {
+  "bundle": "e308-anchor-budget-scheduling-2026-11-25",
+  "seal": "OMEGA-000000273",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-25T19:15:54Z",
+  "sealed_merkle_root": "e8d0b0ad873850ebf31dea4c4d88ec4f05c4ea1cda83f2cbf6531cbd9e4ca10f",
+  "root_matches": true,
+  "study_verdict": "NOT_SUPPORTED"
+ },
+ {
+  "bundle": "e307-verification-budgeted-anchoring-2026-11-25",
+  "seal": "OMEGA-000000268",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-25T18:49:50Z",
+  "sealed_merkle_root": "7403b5366e5bf08b5084516d20ce38630afe9f069664c4517d4ffcdf8dcaddf0",
+  "root_matches": true,
+  "study_verdict": "BUDGETED_ANCHORING_SUPPORTED"
+ },
+ {
+  "bundle": "e306-certificate-identification-2026-11-25",
+  "seal": "OMEGA-000000270",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-25T18:52:23Z",
+  "sealed_merkle_root": "63d85daa22406987a99b6c741552eb93bdd9ec55729755768f77a47e0676a8e8",
+  "root_matches": true,
+  "study_verdict": "NOT_SUPPORTED"
+ },
+ {
+  "bundle": "e305-rule-consensus-2026-11-25",
+  "seal": "OMEGA-000000266",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-25T18:38:49Z",
+  "sealed_merkle_root": "ea1db7238d863c5994ac29892b75d3a2b0f88ec1aae41378829cab3be0d90892",
+  "root_matches": true,
+  "study_verdict": "RULE_LEVEL_CONSENSUS_SUPPORTED"
+ },
+ {
+  "bundle": "e303-warm-start-pinning-2026-11-25",
+  "seal": "OMEGA-000000265",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-25T18:21:37Z",
+  "sealed_merkle_root": "3a8d2fe9256c729e401ab067bd5d16e7c7f9c667efb9c5f5f6b8f94b06605405",
+  "root_matches": true,
+  "study_verdict": "WARM_START_PINNING_SUPPORTED"
+ },
+ {
+  "bundle": "e302-cross-panel-2026-11-25",
+  "seal": "OMEGA-000000263",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-25T17:59:47Z",
+  "sealed_merkle_root": "29f078f53cec37a96420b70a4c8dd3544207f820e6448cf077ab19eab02e5f2e",
+  "root_matches": true,
+  "study_verdict": "CROSS_PANEL_EXACTNESS_SUPPORTED"
+ },
+ {
+  "bundle": "e301-adaptive-decoy-pinning-2026-11-25",
+  "seal": "OMEGA-000000264",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-25T18:03:30Z",
+  "sealed_merkle_root": "d09ef2de24c90bf95942c57cb714a21e3ba05465bce6764d3ee7368ac5ce65f5",
+  "root_matches": true,
+  "study_verdict": "NOT_SUPPORTED"
+ }
+]
